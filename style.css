@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(153, 143, 143);
+}
+
+header {
+    display: flex;
+    height: 100px;
+    width: 100vw;
+    background-color: rgb(41, 41, 122);
+    align-items: center;
+}
+h1{
+    
+    width: 50px;
+    background-color: rgb(12, 118, 97);
+    align-content: left;
+    justify-content: horizontal;
+}
+
+#inicio{
+    width: 12rem;
+    height: 35px;
+    background-color: blue;
+    align-content: left;
+    justify-content: horizontal;
+}
+#funcao{
+    width: 12rem;
+       height: 35px;
+    background-color: blue;
+    align-content: left;
+    justify-content: horizontal;
+}
+#preco{
+    width: 12rem;
+       height: 35px;
+    background-color: blue;
+    align-content: left;
+    justify-content: horizontal;
+}
+#entra{
+    width: 12rem;
+       height: 35px;
+    background-color: blue;
+    align-content: left;
+    justify-content: horizontal;
+}
+button {
+    height: 50px;
+    width: 12rem;
+}
