@@ -5,53 +5,92 @@
 }
 
 body {
-    background-color: rgb(153, 143, 143);
+    background-color:   rgb(38, 43, 82);
+
 }
 
-header {
+nav {
     display: flex;
     height: 100px;
     width: 100vw;
     background-color: rgb(41, 41, 122);
     align-items: center;
+    font-size: 1.2rem;
 }
+
 h1{
     
-    width: 50px;
+    width: 12rem;
     background-color: rgb(12, 118, 97);
     align-content: left;
     justify-content: horizontal;
 }
 
+.saas{
+    color: rgb(30, 178, 146);
+    
+}
+
+#foto {
+    width: 100px;
+    height: 100px;
+}
+
 #inicio{
     width: 12rem;
     height: 35px;
-    background-color: blue;
+    background-color: rgb(29, 85, 118) ;
     align-content: left;
     justify-content: horizontal;
+      border: 2px, solid green;
 }
+
 #funcao{
     width: 12rem;
-       height: 35px;
-    background-color: blue;
+    height: 35px;
+    background-color: rgb(29, 85, 118);
     align-content: left;
     justify-content: horizontal;
+    border: 2px, solid green;
 }
+
 #preco{
     width: 12rem;
        height: 35px;
-    background-color: blue;
+    background-color: rgb(29, 85, 118);
     align-content: left;
     justify-content: horizontal;
+      border: 2px, solid green;
 }
+
 #entra{
     width: 12rem;
        height: 35px;
-    background-color: blue;
+    background-color: rgb(29, 85, 118);
     align-content: left;
     justify-content: horizontal;
+      border: 2px, solid green;
 }
+
 button {
     height: 50px;
     width: 12rem;
+    background-color: rgb(62, 0, 120);
 }
+li {
+    list-style: none;
+
+}
+
+#dropdown li{
+    position: absolute;
+    visibility: hidden;
+    color: blue;
+}
+
+#dropdown:hover {
+  width: 10rem;
+  
+}
+
+
