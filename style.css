@@ -10,6 +10,7 @@ body {
 }
 
 nav {
+    box-shadow: 10px 10px 15px rebeccapurple;
     display: flex;
     height: 100px;
     width: 100vw;
@@ -19,15 +20,16 @@ nav {
 }
 
 h1{
-    
+    color: aliceblue;
     width: 12rem;
-    background-color: rgb(12, 118, 97);
+    background-color: rgb(41, 41, 122);
     align-content: left;
     justify-content: horizontal;
 }
 
 .saas{
-    color: rgb(30, 178, 146);
+    text-shadow: 2px 2px 5px rgb(128, 75, 173);
+    color: rgb(16, 137, 197);
     
 }
 
@@ -37,60 +39,65 @@ h1{
 }
 
 #inicio{
+    color: aliceblue;
     width: 12rem;
     height: 35px;
-    background-color: rgb(29, 85, 118) ;
+    background-color: rgb(23, 24, 90) ;
     align-content: left;
     justify-content: horizontal;
-      border: 2px, solid green;
+      border: 2px, solid rgb(212, 181, 232);
 }
 
 #funcao{
+    color: aliceblue;
     width: 12rem;
     height: 35px;
-    background-color: rgb(29, 85, 118);
+    background-color: rgb(23, 24, 90);
     align-content: left;
     justify-content: horizontal;
-    border: 2px, solid green;
-}
-
-#preco{
-    width: 12rem;
-       height: 35px;
-    background-color: rgb(29, 85, 118);
-    align-content: left;
-    justify-content: horizontal;
-      border: 2px, solid green;
+    border: 2px, solid rgb(212, 181, 232);
 }
 
 #entra{
+    color: aliceblue;
     width: 12rem;
        height: 35px;
-    background-color: rgb(29, 85, 118);
+    background-color: rgb(23, 24, 90);
     align-content: left;
     justify-content: horizontal;
-      border: 2px, solid green;
+      border: 2px, solid rgb(212, 181, 232);
 }
 
 button {
+    
+    cursor: pointer;
+   box-shadow: 5px 5px 5px rgb(109, 98, 109);
+    border: 2px ,solid white;
+    border-radius: 20px;
+    color: aliceblue;
     height: 50px;
     width: 12rem;
     background-color: rgb(62, 0, 120);
 }
-li {
+#botao{
+    color: aliceblue;
+        width: 12rem;
+       height: 35px;
+    background-color: rgb(23, 24, 90);
+    align-content: left;
+    justify-content: horizontal;
+      border: 2px, solid rgb(212, 181, 232);
+}
+#dropdown  {
+    border-radius: 10px;
+    height: 140px;
+    width: 90px;
+    background-color: rgb(61, 57, 117);
+}
+#dropdown li {
     list-style: none;
-
 }
-
-#dropdown li{
-    position: absolute;
-    visibility: hidden;
-    color: blue;
+a {
+    color: aliceblue;
+    text-decoration: none;
 }
-
-#dropdown:hover {
-  width: 10rem;
-  
-}
-
-
