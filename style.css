@@ -5,89 +5,170 @@
 }
 
 body {
-    background-color:   rgb(38, 43, 82);
-
+    background-color: rgb(38, 43, 82);
 }
 
 header {
     box-shadow: 10px 10px 15px rebeccapurple;
     display: flex;
+    justify-content: space-around;
     width: 100vw;
+    height: 100px;
     background-color:  rgb(39, 19, 65);
     align-items: center;
-    font-size: 1.2rem;
+    font-size: 1rem;
 }
 
 #div-logo {
-    background-color: red;
     display: flex;
+    gap: 1rem;
 }
 
 h1{
     color: aliceblue;
-    width: 12rem;
     background-color: rgb(39, 19, 65);
-    align-content: left;
-    justify-content: horizontal;
+    align-content: center;
+    
 }
 
 .saas{
     text-shadow: 2px 2px 5px rgb(128, 75, 173);
     color: rgb(16, 137, 197);
-    
 }
 
 #foto {
     width: 100px;
-    height: 100px;
+    height: 70px;
+    border-radius: 67px;
+}
+
+nav {
+    display: flex;
+    height: auto;
 }
 
 #botoes {
     display: flex;
-     position: relative;
-    bottom: 20px;
+}
+
+#item-menu {
+    cursor: pointer;
+    display: flex;
+}
+
+.nav-item {
+    display: flex;
+
 }
 
 #botoes li{
     color: aliceblue;
-    width: 12rem;
-    height: 35px;
-    background-color: rgb(23, 24, 90);
-    justify-content: horizontal;
-    border: 2px, solid rgb(212, 181, 232);
+    width: 9rem;
+    justify-content: center;
     list-style: none;
-    border-radius: 10px;
 }
-
 #item-menu:hover #dropdown {
-display: block;
+    display: block;
 }
-
 #dropdown {
+    border-radius: 10px;
+    padding: 10px;
+    background-color:  rgb(39, 19, 65);
     display: none;
+    top: 5rem;
+    left: 55.5%;
+    position: absolute;
 }
-button {
-    cursor: pointer;
-    
-   box-shadow: 5px 5px 5px rgb(109, 98, 109);
-    border: 2px ,solid white;
-    border-radius: 20px;
-    color: aliceblue;
-    height: 50px;
-    width: 10rem;
-    background-color: rgb(62, 0, 120);
-    position: relative;
-    left: 50px;
-    bottom: 15px;
 
+#button1 {
+    cursor: pointer;
+    border: 2px  ;
+    border-radius: 5px;
+    color: aliceblue;
+    height: 40px;
+    width: 8rem;
+    background-color: rgb(15, 24, 49);
+    justify-content: center;
 }
+#button2 {
+    cursor: pointer;
+    border: 2px ,solid rgb(43, 89, 216);
+    border-radius: 5px;
+    color: rgb(43, 89, 216);
+    height: 40px;
+    width: 8rem;
+    background-color: rgb(38, 43, 82);
+    justify-content: center;
+}
+
 a {
     color: aliceblue;
     text-decoration: none;
 }
 main {
+    background-color: aliceblue;
     width: 100vw;
     height: 20rem;
+}
+
+#primeira {
+    display: flex;
+    justify-content: space-around;
+    width: 100vw;
+    height: 150px;
+    background-color: rgb(29, 14, 48);
+    padding: 1rem;
+    
+}
+#div-primeira {
+   display: flex;
+    flex-direction: column;
+    padding: 10px;
+    height: 100px;
+}
+#principal {
+    font-size: 2rem;
+    color: #fff;
+}
+#primeira-button{
+    width: 100px;
+    background-color: #0a7de1;
+    border-style: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+#caixa1 {
+    background-color: rgb(59, 59, 66);
+    width: 30%;
+    height: 100px;
+    border-radius: 15px;
+}
+#caixa2 {
+    background-color: rgb(37, 36, 62);
+    width: 100%;
+    height: 90%;
+    margin-top: 2.1rem;
+    border-radius: 0px 0px 25px 25px;
+}
+#favorito {
+    font-size: 23px;
+    display: inline-block;
+    
+    padding: 20px;
+    justify-content: space-around;
+    border: 2px dashed rgb(52, 50, 109);
+}
+#segunda {
+    display: flex;
+    width: 100vw;
+    height: 100px;
+    background-color: aliceblue;
+}
+#terceira {
+        width: 100vw;
+    height: 120px;
+    background-color: rgb(29, 14, 48);
 }
 
 .rodape {
@@ -107,10 +188,9 @@ background-image: linear-gradient(to bottom,rgb(39, 19, 65),rgb(62, 0, 120  ));
 }
 
 #texto-rodape {
-    font-size: 1.5rem;
+    font-size: 1rem;
     position: relative;
-   left: 25rem;
-   bottom: 5rem;
-        color: aliceblue;
-    
+    left: 25rem;
+    bottom: 5rem;
+    color: aliceblue;
 }
