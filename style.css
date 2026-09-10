@@ -17,6 +17,7 @@ header {
     background-color:  rgb(39, 19, 65);
     align-items: center;
     font-size: 1rem;
+    border-bottom: 1px solid rgb(71, 47, 101);
 }
 
 #div-logo {
@@ -75,9 +76,19 @@ nav {
     padding: 10px;
     background-color:  rgb(39, 19, 65);
     display: none;
-    top: 5rem;
-    left: 55.5%;
     position: absolute;
+    top: 3.7rem;
+    left: 65%;
+    position: absolute;
+    border: 1px solid rgb(67, 44, 95);
+    z-index: 1000;
+}
+.dropdown-item {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgb(67, 44, 95);
+    border-radius: 5px;
 }
 
 #button1 {
@@ -121,10 +132,11 @@ main {
     
 }
 #div-primeira {
-   display: flex;
+    display: flex;
     flex-direction: column;
     padding: 10px;
     height: 100px;
+
 }
 #principal {
     font-size: 2rem;
@@ -147,17 +159,24 @@ main {
 #caixa2 {
     background-color: rgb(37, 36, 62);
     width: 100%;
-    height: 90%;
+    height: 95%;
     margin-top: 2.1rem;
-    border-radius: 0px 0px 25px 25px;
+    border-radius: 0px 0px 0px 0px;
+
+}
+#caixa3 {
+    background-color: rgb(20, 6, 73);
+    padding: 10px 40px ;
+    border-radius: 5px 5px 5px 5px;
 }
 #favorito {
-    font-size: 23px;
+    font-size: 18px;
     display: inline-block;
-    
-    padding: 20px;
+    width: 90%;
+    padding: 20px 40px;
     justify-content: space-around;
-    border: 2px dashed rgb(52, 50, 109);
+    border: 1px dashed rgb(52, 50, 109);
+    color: white;
 }
 #segunda {
     display: flex;
@@ -166,7 +185,7 @@ main {
     background-color: aliceblue;
 }
 #terceira {
-        width: 100vw;
+    width: 100vw;
     height: 120px;
     background-color: rgb(29, 14, 48);
 }
