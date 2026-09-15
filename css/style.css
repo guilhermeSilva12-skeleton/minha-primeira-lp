@@ -152,27 +152,27 @@ main {
 }
 #caixa1 {
     background-color: rgb(59, 59, 66);
-    width: 30%;
-    height: 100px;
+    width: 38%;
+    height: 84%;
     border-radius: 15px;
+    padding: 0px 0px 10px 0px;
 }
 #caixa2 {
     background-color: rgb(37, 36, 62);
     width: 100%;
-    height: 95%;
-    margin-top: 2.1rem;
+    height: 100%;
+    margin-top: 2rem;
     border-radius: 0px 0px 0px 0px;
-
 }
 #caixa3 {
     background-color: rgb(20, 6, 73);
-    padding: 10px 40px ;
+    padding: 10px 40px;
     border-radius: 5px 5px 5px 5px;
 }
 #favorito {
-    font-size: 18px;
+    font-size: 14px;
     display: inline-block;
-    width: 90%;
+    width: 78%;
     padding: 20px 40px;
     justify-content: space-around;
     border: 1px dashed rgb(52, 50, 109);
@@ -184,6 +184,12 @@ main {
     height: 100px;
     background-color: aliceblue;
 }
+#plano {
+    background-color: blue;
+}
+.planos {
+    background-color: blue;
+}
 #terceira {
     width: 100vw;
     height: 120px;
@@ -191,7 +197,7 @@ main {
 }
 
 .rodape {
-background-image: linear-gradient(to bottom,rgb(39, 19, 65),rgb(62, 0, 120  ));
+    background-image: linear-gradient(to bottom,rgb(39, 19, 65),rgb(62, 0, 120  ));
     display: flex;
     background-color: rgb(39, 19, 65) ;
     width: 100vw;
@@ -199,7 +205,6 @@ background-image: linear-gradient(to bottom,rgb(39, 19, 65),rgb(62, 0, 120  ));
     padding: 1rem;
 }
 #meu-saas {
-
    position: relative;
    left: 100px;
     color: aliceblue;
