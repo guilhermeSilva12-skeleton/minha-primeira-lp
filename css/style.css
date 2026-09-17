@@ -9,7 +9,6 @@ body {
 }
 
 header {
-    box-shadow: 10px 10px 15px rebeccapurple;
     display: flex;
     justify-content: space-around;
     width: 100vw;
@@ -50,6 +49,11 @@ nav {
 
 #botoes {
     display: flex;
+    
+}
+#botoes :hover {
+    background-color: rgb(28, 8, 143);
+    border-radius: 5px;
 }
 
 #item-menu {
@@ -82,6 +86,10 @@ nav {
     position: absolute;
     border: 1px solid rgb(67, 44, 95);
     z-index: 1000;
+}
+#dropdown li :hover {
+    background-color: rgb(22, 13, 97);
+    width: 200px;
 }
 .dropdown-item {
     display: block;
@@ -180,20 +188,50 @@ main {
 }
 #segunda {
     display: flex;
+    flex-direction: column;
     width: 100vw;
     height: 100px;
     background-color: aliceblue;
 }
-#plano {
-    background-color: blue;
+#planos {
+    display: flex;
+    margin: 2px 200px;
+    padding: 8px 3rem;
+    background-color: #22074e;
+    width: 250px;
+    height: 3rem;
+    border: 2px solid black;
+    border-radius: 25px;
 }
-.planos {
-    background-color: blue;
+#plano1{
+    background-color: rgb(41, 99, 186);
+    color: #fff;
+    border-radius: 5px;
+    padding: 2px 2px;
+    width: 3.7rem;
+    height: 1.8rem;
 }
-#terceira {
-    width: 100vw;
-    height: 120px;
-    background-color: rgb(29, 14, 48);
+.plano {
+    background-color: blue;
+    color: black;
+    border-radius: 5px;
+    padding: 4px 2px;
+    width: 4rem;
+    height: 1.8rem;
+
+}
+.plan{
+    display: flex;
+    flex-direction: column;
+    background-color: #22074e;
+    margin: 0px 15rem;
+    border-radius: 10px;
+    color: #6096d7;
+    
+}
+.plan-tittle {
+    color: aliceblue;
+
 }
 
 .rodape {
@@ -201,8 +239,7 @@ main {
     display: flex;
     background-color: rgb(39, 19, 65) ;
     width: 100vw;
-    height: 10rem;
-    padding: 1rem;
+   
 }
 #meu-saas {
    position: relative;

@@ -9,7 +9,6 @@ body {
 }
 
 header {
-    box-shadow: 10px 10px 15px rebeccapurple;
     display: flex;
     justify-content: space-around;
     width: 100vw;
